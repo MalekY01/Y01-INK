@@ -79,7 +79,7 @@ Tachiyomi 0.15.3, with an Arabic and English interface for everything that was a
 | --- | --- |
 | Android | 6.0 or newer |
 | Processor | ARM 32 and 64 bit, x86 32 and 64 bit, all in one file |
-| Tested on | Android 15 (emulator); an earlier build also on Android 17 (OnePlus phone) |
+| Tested on | Android 17 (OnePlus phone) and Android 15 (emulator) |
 
 ## Installation
 
@@ -88,9 +88,12 @@ Tachiyomi 0.15.3, with an Arabic and English interface for everything that was a
 2. Open the file. If Android asks, allow your browser to install apps.
 3. Confirm the installation.
 
-Android warns about every app that does not come from its store. Some phones, such as those from OnePlus and OPPO, may
-show a further warning about sensitive permissions. The app needs the permission to install packages for its
+Android warns about every app that does not come from its store. The app needs the permission to install packages for its
 extensions and its own updates.
+
+**On some OnePlus and OPPO phones** the installer says *Sensitive permissions requested* and *Developer identity not
+verified*, and its only large button is *Cancel*. To go on, tap the small grey words **continue installation** at the end of
+the second text. An *Install* button below them belongs to an advertisement for another app.
 
 **To make sure that the file is unchanged,** compare its SHA-256 checksum with the one on the release page. On Windows:
 
