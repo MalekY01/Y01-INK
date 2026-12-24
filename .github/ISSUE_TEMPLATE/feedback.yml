@@ -1,0 +1,20 @@
+name: Feedback · رأيك في التطبيق
+description: Tell us what you like and what bothers you. · أخبرنا بما يعجبك وما يزعجك.
+title: "[Feedback] "
+labels: [feedback]
+body:
+  - type: textarea
+    id: good
+    attributes:
+      label: What do you like? · ما الذي يعجبك؟
+  - type: textarea
+    id: bad
+    attributes:
+      label: What should be better? · ما الذي يجب تحسينه؟
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Y01 INK · إصدار التطبيق
+      placeholder: "0.1"

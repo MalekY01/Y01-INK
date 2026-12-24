@@ -1,0 +1,59 @@
+name: Problem · مشكلة
+description: Something does not work as it should. · شيء لا يعمل كما ينبغي.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in Arabic or English. This page is public: leave out personal information.
+        اكتب بالعربية أو الإنجليزية. هذه الصفحة عامة، فلا تكتب معلومات شخصية.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Y01 INK · إصدار التطبيق
+      description: More → About · المزيد ← حول التطبيق
+      placeholder: "0.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version · الهاتف وإصدار أندرويد
+      placeholder: Samsung Galaxy A54, Android 14
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where · أين
+      options:
+        - Reader · القارئ
+        - Library, history or downloads · المكتبة أو السجل أو التنزيلات
+        - Adding or using a website · إضافة موقع أو استخدامه
+        - Extensions · الإضافات
+        - Updating the app · تحديث التطبيق
+        - Backup and restore · النسخ الاحتياطي والاستعادة
+        - Something else · شيء آخر
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect? · ماذا حدث، وماذا توقعت؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps that lead to the problem · الخطوات التي تؤدي إلى المشكلة
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots or other details · لقطات أو تفاصيل أخرى
